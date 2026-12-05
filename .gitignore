@@ -1,0 +1,15 @@
+.build/
+build/
+.swiftpm/
+.DS_Store
+*.xcodeproj
+*.xcworkspace
+*.xcuserdata/
+.env
+.env.*
+*.p12
+*.pem
+*.key
+*.cer
+*.mobileprovision
+*.log

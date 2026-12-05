@@ -1,0 +1,44 @@
+name: Bug Report
+description: Report a bug or parsing issue in UsageAI
+title: "[Bug]: "
+labels: [ "bug" ]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue! Please use `--probe --redact` before pasting output and **never paste personal emails, tokens, or auth files**.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the issue clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open UsageAI from the menu bar
+        2. Click ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. actual behavior
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: macOS & CLI versions
+      placeholder: "macOS 15.x, agy x.y.z, claude x.y.z, grok x.y.z"
+    validations:
+      required: true
+  - type: textarea
+    id: probe
+    attributes:
+      label: Redacted probe output (optional)
+      description: "Run `./build/UsageAI.app/Contents/MacOS/UsageAI --probe --redact` and double-check nothing private appears before pasting."
+      render: text
